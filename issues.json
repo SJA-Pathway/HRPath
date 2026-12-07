@@ -1,0 +1,867 @@
+[
+  {
+    "title": "[HR-001] Add a 'Hybrid' work mode to the checklist",
+    "body": "The builder only knows remote or on-site. Hybrid hires need both a shipped laptop and a desk booking. Replace the checkbox with a three-way choice and adjust the pre-start items.\n\n**Acceptance criteria**\n- Work mode is a radio group: on-site, hybrid, remote\n- Hybrid adds both the laptop shipping and desk booking items\n- Unit tests cover all three modes\n\n---\n**Area:** Onboarding checklists · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-001-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-002] Write the onboarding item library for five more roles",
+    "body": "The builder supports five roles. Add data for data analyst, customer support, marketing, finance and engineering manager, each with role-specific tools and a meaningful first win.\n\n**Acceptance criteria**\n- Five new entries in `ROLES` with three tools and a first win each\n- Wording is concrete and jargon-free\n- The role dropdown lists the new roles\n\n---\n**Area:** Onboarding checklists · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-002-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content"
+    ]
+  },
+  {
+    "title": "[HR-003] Show overdue phases in the checklist",
+    "body": "If today is past a phase's due date and it still has open items, the phase should say so. Add an 'Overdue' badge with text, not colour alone.\n\n**Acceptance criteria**\n- Phase header shows 'Overdue' when due date < today and items remain\n- Badge uses an icon plus text\n- Pure helper `isOverdue(phase, today, done)` with tests\n\n---\n**Area:** Onboarding checklists · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-003-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-004] Print-friendly checklist",
+    "body": "Managers like to print the first-week plan. Add print styles so the checklist prints cleanly on one or two pages with tick boxes.\n\n**Acceptance criteria**\n- Navigation, tabs and form are hidden in print\n- Checkboxes render as empty squares or ticks\n- Checked in Chrome and Firefox print preview\n\n---\n**Area:** Onboarding checklists · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-004-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-005] Design the onboarding progress celebration",
+    "body": "When every item is ticked, the moment should feel good without being noisy. Design a small, tasteful completion state for both themes, with a reduced-motion version.\n\n**Acceptance criteria**\n- Mockups for light, dark and reduced motion\n- No confetti libraries; a lightweight CSS or SVG idea\n- Spec in `docs/design/onboarding-complete.md`\n\n---\n**Area:** Onboarding checklists · **Level:** good-first-issue · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-005-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-006] Custom checklist items",
+    "body": "Every company has its own rituals. Let users add, edit, reorder and remove items in any phase, saved locally alongside the generated ones.\n\n**Acceptance criteria**\n- Add, edit, delete and move up/down work by keyboard\n- Custom items survive a page reload\n- Generated items can be hidden but restored\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-006-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-007] Export the checklist as an .ics calendar",
+    "body": "Turn each phase's items into calendar reminders on their due dates so managers and new hires see them in their calendar app.\n\n**Acceptance criteria**\n- One all-day event per phase listing its items\n- Valid iCalendar output validated in tests\n- Download button next to 'Copy as Markdown'\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-007-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-008] Owner view: filter the checklist by person",
+    "body": "IT only cares about IT items. Add an owner filter (Manager, IT, HR, Buddy, New hire) that shows only that owner's items across phases.\n\n**Acceptance criteria**\n- Filter chips for each owner with counts\n- Progress ring reflects the filtered set with a clear label\n- State is reflected in the URL\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-008-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-009] Templates: save and share a checklist configuration",
+    "body": "Let HR teams save a configured checklist (role, mode, custom items) as a template and share it as a link or JSON file.\n\n**Acceptance criteria**\n- Export and import a template as JSON with schema validation\n- Shareable link encodes the template compactly\n- Invalid imports show a plain-language error\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-009-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-010] Write the 'great first week' guide for managers",
+    "body": "The tool covers tasks; managers also need the why. Write a short guide on running a new hire's first week well, linked from the checklist.\n\n**Acceptance criteria**\n- `docs/first-week-guide.md` with sections for before day 1, day 1 and week 1\n- Practical, inclusive advice for remote and on-site hires\n- Linked from the onboarding panel\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-010-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-011] Draft a personalised welcome email",
+    "body": "Given the role, manager name, start date and work mode, draft a warm welcome email. Use a provider-agnostic LLM interface with a template fallback.\n\n**Acceptance criteria**\n- `draftWelcome(opts, {provider})` returns subject and body\n- Template fallback works offline and is tested\n- Draft is clearly editable and never sent automatically\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-011-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-012] Suggest missing onboarding items",
+    "body": "Compare a customised checklist with best-practice items for the role and suggest what might be missing, with a reason for each suggestion.\n\n**Acceptance criteria**\n- Rule-based comparison against a curated item library ships first\n- Optional model-based suggestions behind the same interface\n- Each suggestion can be added with one click\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-012-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-013] Public holiday aware due dates",
+    "body": "Due dates skip weekends but not holidays. Add optional country holiday calendars from a bundled data file and skip them when computing due dates.\n\n**Acceptance criteria**\n- `addWorkdays` accepts a set of holiday dates\n- Bundled data for at least three countries with a source note\n- Tests cover a holiday on a due date\n\n---\n**Area:** Onboarding checklists · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-013-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-014] Supabase persistence for checklists",
+    "body": "Move checklist state from localStorage to Supabase so a manager and new hire share one checklist. Use row-level security so each company only sees its own rows.\n\n**Acceptance criteria**\n- SQL migration with tables and RLS policies in `supabase/migrations`\n- Env var names documented in `.env.example`, no keys committed\n- Falls back to localStorage when Supabase isn't configured\n\n---\n**Area:** Onboarding checklists · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-014-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-015] Slack-style reminder digest",
+    "body": "Generate a daily digest of items due today per owner as a JSON payload that a chat webhook could post. Keep delivery pluggable and off by default.\n\n**Acceptance criteria**\n- `buildDigest(checklists, date)` groups due items by owner\n- Webhook adapter interface with a console adapter for tests\n- Docs explain configuring a webhook URL via env vars only\n\n---\n**Area:** Onboarding checklists · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-015-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-016] Onboarding survey analysis",
+    "body": "New hires answer a short 30-day survey. Cluster free-text answers into themes and summarise sentiment per theme, using a fictional sample dataset.\n\n**Acceptance criteria**\n- Fictional dataset of 80 survey responses in `src/data/onboarding-survey.json`\n- Theme clustering works offline (keywords) with an optional embeddings mode\n- Output never shows individual answers below a group size of 5\n\n---\n**Area:** Onboarding checklists · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-016-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-017] Port onboarding to TypeScript",
+    "body": "The project stack is TypeScript. Migrate `src/onboarding.js` to TypeScript with exported types and keep the site and tests working.\n\n**Acceptance criteria**\n- `strict` TypeScript with exported `Checklist` and `Phase` types\n- Tests pass against compiled output\n- Build step documented in README\n\n---\n**Area:** Onboarding checklists · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-017-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-018] Sort the directory by name, team or local time",
+    "body": "Add a sort control to the directory: alphabetical, by team, or by who is currently in working hours first.\n\n**Acceptance criteria**\n- Sort select with three options, keyboard accessible\n- 'Working now' sort puts in-hours people first\n- Pure sort helpers with tests\n\n---\n**Area:** Team directory · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-018-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-019] Expand the fictional company to 30 people",
+    "body": "Larkspur Labs has 16 people. Add 14 more fictional teammates with varied roles, time zones and skills so filters feel realistic.\n\n**Acceptance criteria**\n- 30 people total, all clearly fictional\n- At least 8 time zones and 4 teams represented\n- No real public figures' names\n\n---\n**Area:** Team directory · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-019-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content"
+    ]
+  },
+  {
+    "title": "[HR-020] Copy a person's contact card",
+    "body": "Add a 'Copy' action on each card that copies name, role, team and city as plain text for pasting into chat.\n\n**Acceptance criteria**\n- Copy button with an accessible label per person\n- aria-live confirmation after copying\n- 44px tap target\n\n---\n**Area:** Team directory · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-020-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-021] Highlight matching text in search results",
+    "body": "When searching 'design', highlight the matching part of names, roles and skills so people see why a card matched.\n\n**Acceptance criteria**\n- Matches wrapped in `<mark>` with accessible styling in both themes\n- Accent-insensitive matching still highlights correctly\n- No HTML injection: text is escaped first\n\n---\n**Area:** Team directory · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-021-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-022] Design the person profile drawer",
+    "body": "Cards show a summary. Design a profile drawer with bio, skills, working hours, manager and 'ask me about' topics, for phone and desktop.\n\n**Acceptance criteria**\n- Mockups at 390px and 1440px, both themes\n- Focus trap and close behaviour described\n- Uses initials avatars, no photos\n\n---\n**Area:** Team directory · **Level:** good-first-issue · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-022-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-023] Build the person profile drawer",
+    "body": "Implement the profile drawer: opens from a card, shows the full profile, closes with Escape, and returns focus to the card.\n\n**Acceptance criteria**\n- Drawer is a dialog with focus trap and Escape to close\n- URL hash links straight to a profile\n- Works at 390px without horizontal scroll\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-023-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-024] Org chart view",
+    "body": "Add a manager field to the data and render an org chart view with collapsible branches, plus a list fallback for screen readers.\n\n**Acceptance criteria**\n- `managerId` added to every fictional person\n- Tree view with expand/collapse by keyboard\n- Accessible nested list version\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-024-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-025] Time-zone meeting finder",
+    "body": "Pick two to five people and see the hours where everyone is in working hours, shown as a 24-hour strip.\n\n**Acceptance criteria**\n- Select people from the directory to compare\n- Overlap computed with `Intl` and shown in the viewer's zone\n- Tests include a daylight-saving week\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-025-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-026] CSV import for directory data",
+    "body": "Let teams try the directory with their own data by importing a CSV (name, role, team, city, time zone, skills). Data stays in the browser.\n\n**Acceptance criteria**\n- Validation errors name the row and column\n- Unknown time zones are flagged with a suggestion\n- 'Back to sample company' restores Larkspur Labs\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-026-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-027] Write a privacy note for people directories",
+    "body": "Directories hold personal data. Write guidance on what to include, consent, visibility settings and data minimisation, and link it from the tool.\n\n**Acceptance criteria**\n- `docs/directory-privacy.md` written in plain language\n- Covers consent, opt-outs and minimum data\n- Not legal advice, and says so\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-027-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-028] Skill search with synonyms",
+    "body": "Searching 'JS' should find TypeScript people; 'hiring' should find recruiters. Add a synonym map plus optional embedding search over skills.\n\n**Acceptance criteria**\n- Curated synonym file with at least 60 mappings\n- Optional embedding mode behind an interface, off by default\n- Tests show synonym hits rank above weak matches\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-028-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-029] 'Who can help me with…' assistant",
+    "body": "Answer questions like 'who knows Postgres and is online now?' by parsing the question into filters, then running the existing search.\n\n**Acceptance criteria**\n- Rule-based parser handles skill, team and availability phrases\n- Optional LLM parser returns the same filter object\n- Shows the filters it applied so results are explainable\n\n---\n**Area:** Team directory · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-029-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-030] Supabase-backed directory with self-service profiles",
+    "body": "Let people edit their own profile (skills, status, ask-me-about) with Supabase auth and RLS so they can only edit themselves.\n\n**Acceptance criteria**\n- Migrations and RLS policies committed\n- Magic-link auth flow documented, env var names in `.env.example`\n- Optimistic UI with error rollback\n\n---\n**Area:** Team directory · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-030-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-031] Directory performance at 5,000 people",
+    "body": "Generate a 5,000-person fictional dataset and make search and rendering fast: indexed search and windowed rendering.\n\n**Acceptance criteria**\n- Search responds in under 50 ms on a mid-range laptop\n- Only visible cards are rendered\n- Benchmark script committed with results in the PR\n\n---\n**Area:** Team directory · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-031-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-032] Skills gap map for a team",
+    "body": "Given a team and a target skill set, show coverage and gaps across the team as a heatmap, with suggested learning or hiring actions.\n\n**Acceptance criteria**\n- Single-hue heatmap with a table view\n- Suggestions explain the gap they address\n- Works with the fictional dataset and imported CSVs\n\n---\n**Area:** Team directory · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-032-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-033] Availability status from calendar free/busy",
+    "body": "Optionally read free/busy from an ICS feed URL to set a person's status automatically, processed client-side or in a Worker.\n\n**Acceptance criteria**\n- Parses ICS free/busy for today\n- Worker proxy refuses private IPs and large files\n- Feature is opt-in and documented\n\n---\n**Area:** Team directory · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-033-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-034] Add goal libraries for two more role families",
+    "body": "Plans cover five role families. Add data and marketing families with their own systems, outputs, partners and metrics.\n\n**Acceptance criteria**\n- Two new entries in `FAMILIES` with all fields\n- Plans for both read naturally\n- Tests updated for the new families\n\n---\n**Area:** 30-60-90 plans · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-034-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content"
+    ]
+  },
+  {
+    "title": "[HR-035] Let users edit plan goals inline",
+    "body": "Generated goals are a starting point. Make each goal editable in place, and keep edits when other options change where possible.\n\n**Acceptance criteria**\n- Goals are editable with keyboard and screen readers\n- Edited goals are marked and survive option changes\n- 'Reset to generated' restores the original\n\n---\n**Area:** 30-60-90 plans · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-035-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-036] Download the plan as a Markdown file",
+    "body": "Copy works, but some people want a file. Add 'Download .md' using the existing `planToMarkdown`.\n\n**Acceptance criteria**\n- Download button next to Copy\n- File name uses the job title, slugified\n- Works in Safari, Chrome and Firefox\n\n---\n**Area:** 30-60-90 plans · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-036-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-037] Plan check-in tracker",
+    "body": "Turn the plan into a tracker: mark goals as not started, in progress or done, with a note per check-in, saved locally.\n\n**Acceptance criteria**\n- Three-state status per goal with text labels\n- Check-in notes with dates\n- Progress summary per phase\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-037-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-038] Export the plan as a styled PDF",
+    "body": "Managers share plans in reviews. Produce a clean print layout that saves as PDF, with the three phases side by side on landscape.\n\n**Acceptance criteria**\n- Print stylesheet with landscape layout\n- Works in Chrome and Firefox print to PDF\n- Plan title, date and phases fit on one page for typical plans\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-038-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-039] Design a visual timeline for the plan",
+    "body": "Design an alternative view showing the 90 days as a timeline with milestones and check-in dates, for phone and desktop.\n\n**Acceptance criteria**\n- Mockups in both themes at 390px and 1440px\n- Shows today's position on the timeline\n- Notes in `docs/design/plan-timeline.md`\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-039-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-040] Write example plans for five real-world roles",
+    "body": "Write five complete example plans (people partner, engineer, designer, AE, ops analyst) to show what great looks like, with fictional context.\n\n**Acceptance criteria**\n- `docs/examples/` with five plans in Markdown\n- Each includes measurable success criteria\n- Reviewed for inclusive language\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-040-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-041] Turn a job description into a 30-60-90 plan",
+    "body": "Paste a job description and get a plan whose goals reference the role's actual responsibilities. Provider-agnostic LLM with a keyword-based fallback.\n\n**Acceptance criteria**\n- `planFromJD(text, {provider})` returns the same shape as `generatePlan`\n- Fallback extracts responsibilities with simple rules and is tested\n- UI keeps the generated plan editable\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-041-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-042] SMART goal checker",
+    "body": "Check each goal for being specific, measurable, achievable, relevant and time-bound, and suggest a sharper rewrite for weak ones.\n\n**Acceptance criteria**\n- Rule-based checks for numbers, timeframes and vague verbs\n- Optional rewrite via provider interface\n- Each flag explains which SMART letter failed\n\n---\n**Area:** 30-60-90 plans · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-042-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-043] Manager and new hire shared plan with Supabase",
+    "body": "Store plans in Supabase so manager and new hire edit the same plan, with comments per goal and RLS limiting access to the two of them.\n\n**Acceptance criteria**\n- Migrations, RLS policies and seed data committed\n- Real-time updates when the other person edits\n- Env var names documented, no keys in the repo\n\n---\n**Area:** 30-60-90 plans · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-043-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-044] Plan analytics for HR",
+    "body": "Aggregate anonymised plan progress across many fictional new hires: share of goals done by day 30/60/90 and common blockers.\n\n**Acceptance criteria**\n- Fictional dataset of 50 plans\n- Aggregates never show groups smaller than 5\n- Charts with table fallbacks\n\n---\n**Area:** 30-60-90 plans · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-044-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-045] Check-in summary writer",
+    "body": "Summarise a month of check-in notes into a short, balanced update for the 30/60/90 review, citing the notes it used.\n\n**Acceptance criteria**\n- Summary cites the note dates it draws from\n- Bias guardrails: no inferences about personality or protected characteristics, tested with fixtures\n- Clearly marked as a draft for the manager to edit\n\n---\n**Area:** 30-60-90 plans · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-045-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-046] Bias and language review for plans and feedback",
+    "body": "Flag gendered or coded language ('aggressive', 'abrasive', 'rockstar') in plans and feedback and suggest neutral alternatives.\n\n**Acceptance criteria**\n- Curated word list with sources and alternatives\n- Highlights phrases in place with explanations\n- Tests with at least 30 fixture sentences\n\n---\n**Area:** 30-60-90 plans · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-046-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-047] Port plan generator to TypeScript and Next.js page",
+    "body": "Create a Next.js page for the plan tool using the TypeScript version of `plan.js`, keeping parity with the static demo.\n\n**Acceptance criteria**\n- `strict` TypeScript types for plans\n- Next.js page with the same output as the static tool\n- Visual parity screenshots in both themes\n\n---\n**Area:** 30-60-90 plans · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-047-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-048] Show mentor capacity controls",
+    "body": "Mentor capacity is fixed in data. Add +/- controls in the mentor load list so coordinators can adjust capacity and see matches update.\n\n**Acceptance criteria**\n- Capacity can be changed between 0 and 5 per mentor\n- Matches recompute instantly\n- Buttons have accessible labels and 44px targets\n\n---\n**Area:** Intern management · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-048-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-049] Write the intern programme handbook outline",
+    "body": "Draft the outline of a handbook for interns and mentors: expectations, milestones, check-in rhythm, feedback and completion records.\n\n**Acceptance criteria**\n- `docs/intern-handbook.md` with all sections outlined and two sections written in full\n- Plain, welcoming language\n- Linked from the README\n\n---\n**Area:** Intern management · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-049-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-050] Milestone names on hover and focus",
+    "body": "The milestone dots show progress but not which milestone each is. Add accessible tooltips and a legend listing the five milestones.\n\n**Acceptance criteria**\n- Tooltip on hover and keyboard focus\n- Legend under the milestone list\n- Screen readers announce milestone names\n\n---\n**Area:** Intern management · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-050-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-051] Design intern profile cards",
+    "body": "Design cards for interns showing track, skills, milestone progress, mentor and next check-in, in both themes and at 390px.\n\n**Acceptance criteria**\n- Mockups for phone and desktop\n- States for on-track, at-risk and complete\n- Spec in `docs/design/intern-card.md`\n\n---\n**Area:** Intern management · **Level:** good-first-issue · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-051-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-052] Lock a pairing before re-matching",
+    "body": "Coordinators often agree some pairs by hand. Let them lock a pair so the matcher keeps it and matches everyone else around it.\n\n**Acceptance criteria**\n- Lock toggle on each pair\n- `matchCohort` accepts locked pairs and respects capacity\n- Unit tests with locked pairs\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-052-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-053] Optimal matching with the Hungarian algorithm",
+    "body": "Greedy matching can miss the best overall assignment. Implement an optimal assignment (Hungarian algorithm with capacity expansion) and compare totals.\n\n**Acceptance criteria**\n- `matchOptimal` returns pairs with total score ≥ greedy on all fixtures\n- Handles capacity by duplicating mentor slots\n- UI toggle between greedy and optimal with the total score shown\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-053-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-054] Milestone tracker with dates and evidence",
+    "body": "Let coordinators mark milestones complete with a date and an evidence link (PR, doc, demo recording).\n\n**Acceptance criteria**\n- Each milestone stores date and link\n- Validation for URLs\n- Progress and at-risk lists update\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-054-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-055] Completion record generator",
+    "body": "When an intern finishes, generate a completion record summarising dates, project, milestones and mentor, as a printable page.\n\n**Acceptance criteria**\n- Printable record with all milestone dates\n- Only available when all milestones are complete\n- Uses fictional data in the demo; no certificates are issued by the tool\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-055-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-056] Cohort management: create and archive cohorts",
+    "body": "Support multiple cohorts (e.g. Spring, Summer) with their own interns and mentors, and archive finished ones.\n\n**Acceptance criteria**\n- Create, rename and archive cohorts\n- Switching cohorts updates every panel\n- Data persisted locally with a versioned schema\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-056-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-057] Write mentor guidelines",
+    "body": "Mentors need a short guide: first meeting agenda, weekly check-in questions, giving feedback and when to escalate.\n\n**Acceptance criteria**\n- `docs/mentor-guide.md` with a first-meeting agenda and 10 check-in questions\n- Inclusive, practical tone\n- Linked from the mentor match panel\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-057-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-058] Create a fictional sample cohort of 20 interns",
+    "body": "Expand the sample cohort to 20 interns and 8 mentors with varied tracks, time zones and progress so the demo shows realistic edge cases.\n\n**Acceptance criteria**\n- 20 interns, 8 mentors, all fictional\n- Includes at least two at-risk interns and one complete\n- Tests updated for the new data\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-058-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content"
+    ]
+  },
+  {
+    "title": "[HR-059] Explain each match in plain English",
+    "body": "Turn pair reasons into a sentence a coordinator can paste into an intro message ('You both work with SQL and overlap 6 hours a day').\n\n**Acceptance criteria**\n- Template-based sentences with an optional LLM polish\n- Never invents facts beyond the pair data (tested)\n- Copy button per pair\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-059-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-060] Weekly check-in question generator",
+    "body": "Suggest three check-in questions for a mentor based on the intern's track and current milestone.\n\n**Acceptance criteria**\n- Curated question bank by track and milestone\n- Optional generated questions behind a provider interface\n- Questions avoid personal or sensitive topics\n\n---\n**Area:** Intern management · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-060-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-061] Supabase schema for the intern programme",
+    "body": "Design and implement the Supabase schema for cohorts, interns, mentors, pairs and milestones with RLS for coordinators, mentors and interns.\n\n**Acceptance criteria**\n- Migrations and policies committed with an ERD in docs\n- Each role can only see what it should, covered by policy tests\n- Seed script with fictional data\n\n---\n**Area:** Intern management · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-061-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-062] Mentor and intern self-service portal",
+    "body": "Build a minimal portal where interns update milestone evidence and mentors log check-ins, backed by the Supabase schema.\n\n**Acceptance criteria**\n- Auth with magic links, roles from the database\n- Mobile-first pages at 390px\n- No real personal data in demo or seeds\n\n---\n**Area:** Intern management · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-062-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-063] Early risk signals for interns",
+    "body": "Combine milestone pace, missed check-ins and sentiment in check-in notes into an explainable 'needs attention' signal for coordinators.\n\n**Acceptance criteria**\n- Transparent scoring with weights shown in the UI\n- No automated decisions: signal only prompts a human check-in\n- Fairness note and fixture tests documented\n\n---\n**Area:** Intern management · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-063-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-064] Fairness audit for the matcher",
+    "body": "Check whether matching outcomes differ across groups in fictional data (e.g. time zone regions) and report disparities with suggested weight changes.\n\n**Acceptance criteria**\n- Audit script outputs match quality by group\n- Clear explanation of method and limits\n- Runs on the sample cohort in tests\n\n---\n**Area:** Intern management · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-064-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-065] Interview-to-intern pipeline board",
+    "body": "Add a kanban board for intern applicants (applied, interview, offer, onboarded) with drag-and-drop and a keyboard alternative.\n\n**Acceptance criteria**\n- Four columns with drag-and-drop and 'Move to' menu\n- Fictional applicants only\n- Moving to 'onboarded' creates an onboarding checklist\n\n---\n**Area:** Intern management · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-065-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-066] Write the performance tracker product brief",
+    "body": "Before building, write a one-page brief: users, jobs to be done, goals, check-ins, review cycles and what's out of scope.\n\n**Acceptance criteria**\n- `docs/performance-brief.md` under 800 words\n- Lists the first three tasks to build\n- Reviewed in a GitHub discussion before merge\n\n---\n**Area:** Performance tracker · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-066-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-067] Goal data model and validation",
+    "body": "Create `src/performance.js` with a goal model (title, owner, due date, key results, status) and validation helpers.\n\n**Acceptance criteria**\n- Validation returns field-level, plain-language errors\n- Key results support numeric targets\n- Unit tests for valid and invalid goals\n\n---\n**Area:** Performance tracker · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-067-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-068] Key result progress calculator",
+    "body": "Calculate progress for numeric key results (start, target, current) including 'decrease' goals like reducing time-to-hire.\n\n**Acceptance criteria**\n- Handles increase and decrease targets\n- Clamps to 0–100%\n- Tests include edge cases where start equals target\n\n---\n**Area:** Performance tracker · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-068-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-069] Design the goals dashboard",
+    "body": "Design a dashboard showing a person's goals, key results and status, with empty, loading and error states.\n\n**Acceptance criteria**\n- Mockups at 390px and 1440px in both themes\n- Empty state with illustration and a clear next step\n- Spec in `docs/design/goals-dashboard.md`\n\n---\n**Area:** Performance tracker · **Level:** good-first-issue · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-069-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-070] Write a check-in conversation guide",
+    "body": "Write a short guide for managers on running a useful 20-minute check-in: questions, listening, recording outcomes.\n\n**Acceptance criteria**\n- `docs/check-in-guide.md` with 12 suggested questions\n- Separate sections for managers and employees\n- Linked from the tracker once it exists\n\n---\n**Area:** Performance tracker · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-070-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-071] Goals dashboard UI",
+    "body": "Build the designed goals dashboard as a new demo tool, using fictional goals for Larkspur Labs.\n\n**Acceptance criteria**\n- Lists goals with key result progress bars and status labels\n- Add and edit goals with validation messages\n- Works at 390px with no horizontal scroll\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-071-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-072] Weekly check-in log",
+    "body": "Let a person log a weekly check-in per goal: confidence (1–5), progress update and blockers, saved locally.\n\n**Acceptance criteria**\n- Check-ins stored per goal with dates\n- Confidence trend shown as a small sparkline with a table fallback\n- Edit and delete check-ins\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-072-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-073] Review cycle scheduler",
+    "body": "Configure review cycles (quarterly, half-yearly), compute self-review, peer and manager deadlines, and export them.\n\n**Acceptance criteria**\n- Deadlines computed in working days\n- Export as .ics and Markdown\n- Tests for cycle date maths\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-073-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-074] Peer feedback request flow (local demo)",
+    "body": "Let a person pick peers from the directory and generate feedback request messages with a structured form for responses.\n\n**Acceptance criteria**\n- Peers picked from the team directory data\n- Structured questions with character limits\n- Responses stored locally in the demo only\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-074-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-075] Design the review form",
+    "body": "Design a calm, structured review form: strengths, growth areas, goal outcomes and an overall summary, with autosave indicators.\n\n**Acceptance criteria**\n- Mockups for long-form writing on phone and desktop\n- Autosave and error states included\n- Accessible labels and help text\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-075-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-076] Review form with autosave",
+    "body": "Build the review form with local autosave, word counts and a 'ready to submit' checklist.\n\n**Acceptance criteria**\n- Autosaves every few seconds with a visible status\n- Restores drafts after reload\n- Submit is disabled until required sections are filled\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-076-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-077] Write rating scale definitions",
+    "body": "If reviews use ratings, they need clear definitions. Write behavioural anchors for a 4-point scale with examples per level.\n\n**Acceptance criteria**\n- `docs/rating-scale.md` with anchors and examples\n- Guidance on avoiding recency and halo bias\n- Linked from the review form\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-077-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-078] Feedback quality coach",
+    "body": "As someone writes feedback, flag vague comments ('good job') and suggest making them specific, behavioural and actionable.\n\n**Acceptance criteria**\n- Rule-based checks for vagueness, missing examples and personality labels\n- Optional provider-based suggestions\n- Never rewrites automatically; suggestions only\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-078-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-079] Summarise a quarter of check-ins",
+    "body": "Turn a quarter of check-in entries for one goal into a short factual summary for the review, citing the entries used.\n\n**Acceptance criteria**\n- Summary lists cited check-in dates\n- Deterministic extractive fallback\n- Guardrails tested against invented facts\n\n---\n**Area:** Performance tracker · **Level:** intermediate · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-079-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-080] Supabase schema and RLS for performance data",
+    "body": "Performance data is sensitive. Design the schema for goals, check-ins and reviews with strict RLS: employees see their own, managers see their reports.\n\n**Acceptance criteria**\n- Migrations with policies and policy tests\n- Audit columns for created/updated by\n- Documented data retention approach\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-080-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-081] Calibration view for managers",
+    "body": "Show a team's ratings distribution for calibration sessions, with anonymisation options and notes.\n\n**Acceptance criteria**\n- Distribution chart with table fallback\n- Anonymised mode hides names\n- Fictional data only in the demo\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-081-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-082] Goal alignment tree",
+    "body": "Show how individual goals ladder up to team and company goals as an interactive tree with progress roll-up.\n\n**Acceptance criteria**\n- Roll-up progress computed from children\n- Keyboard navigable tree\n- Handles goals with no parent gracefully\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-082-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-083] Bias checks across review text",
+    "body": "Analyse a set of fictional reviews for language differences across groups (e.g. more personality words for one group) and report patterns.\n\n**Acceptance criteria**\n- Method documented with limitations\n- Uses the word lists from the language review tool\n- Report never singles out individuals\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-083-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-084] Goal suggestion from role and team goals",
+    "body": "Suggest two or three draft goals for a person from their role and the team's goals, each with measurable key results.\n\n**Acceptance criteria**\n- Output validated by the goal model\n- Template fallback offline\n- Suggestions clearly labelled as drafts\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-084-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-085] Self-review drafting assistant",
+    "body": "Help someone draft a self-review from their own goals and check-ins, keeping their voice and citing evidence.\n\n**Acceptance criteria**\n- Uses only the person's own data\n- Every claim links to a goal or check-in\n- Opt-in, with a clear note that the person edits and owns the text\n\n---\n**Area:** Performance tracker · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-085-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-086] Write CONTRIBUTING.md",
+    "body": "Turn the site's five steps into a full contributing guide: branches, commit style, running tests, updating `tasks.json` and regenerating `issues.json`.\n\n**Acceptance criteria**\n- `CONTRIBUTING.md` at the repo root, linked from the README\n- Explains `npm run verify`\n- Friendly, plain-language tone\n\n---\n**Area:** Platform, data & site · **Level:** good-first-issue · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-086-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-087] Update the URL when switching demo tools",
+    "body": "The site reads `?tool=` on load. Update it when tabs change so links to a specific tool can be shared.\n\n**Acceptance criteria**\n- `history.replaceState` on tab change\n- Back button behaviour unchanged\n- Works for all four tools\n\n---\n**Area:** Platform, data & site · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-087-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-088] Back to top button",
+    "body": "The task board makes the page long on phones. Add a back-to-top button that appears after the demo section.\n\n**Acceptance criteria**\n- Appears after scrolling past the demo\n- Respects reduced motion\n- 44px target with visible focus\n\n---\n**Area:** Platform, data & site · **Level:** good-first-issue · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-088-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "good first issue",
+      "difficulty:beginner",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-089] Local verify script",
+    "body": "Add `scripts/verify.sh` that runs tests, checks `issues.json` is in sync and builds the site. There's no CI by design, so this is the pre-PR check.\n\n**Acceptance criteria**\n- `npm run verify` exits non-zero on any failure\n- Documented in CONTRIBUTING.md\n- Runs in under 10 seconds\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-089-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-090] Accessibility audit of the four tools",
+    "body": "Run axe and a keyboard-only pass over every tool and fix issues: labels, focus order, live regions and contrast.\n\n**Acceptance criteria**\n- axe reports no serious or critical issues\n- Every tool usable by keyboard alone\n- Findings listed in the PR\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-090-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-091] Open Graph image template for HRPath pages",
+    "body": "Design a 1200×630 social image template using the org-tree motif that can be rendered from HTML for new pages.\n\n**Acceptance criteria**\n- Template plus two example renders\n- Legible at small preview sizes\n- Original artwork only\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** design\n\nComment on this issue to claim it, then branch as `feat/hr-091-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "design"
+    ]
+  },
+  {
+    "title": "[HR-092] Supabase project bootstrap",
+    "body": "Add a `supabase/` folder with config, a first migration and seed data so contributors can run a local Supabase for the backend tasks.\n\n**Acceptance criteria**\n- `supabase start` works with documented steps\n- Seed data is fictional\n- `.env.example` lists variable names only\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-092-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-093] Write an HR data protection primer for contributors",
+    "body": "Contributors handle HR features. Write a primer on personal data, sensitive data, minimisation and why the demo uses only fictional data.\n\n**Acceptance criteria**\n- `docs/data-protection.md` in plain language\n- Checklist for reviewing PRs that touch personal data\n- Not legal advice, and says so\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** content\n\nComment on this issue to claim it, then branch as `feat/hr-093-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "content",
+      "docs"
+    ]
+  },
+  {
+    "title": "[HR-094] Publish the toolkit as an npm package",
+    "body": "Package `src/` with an exports map, README section and changelog, and verify with `npm pack`. Publishing is done by the maintainer.\n\n**Acceptance criteria**\n- `npm pack` contains only src, README and LICENSE\n- Exports map covers every module\n- CHANGELOG.md started\n\n---\n**Area:** Platform, data & site · **Level:** intermediate · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-094-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:medium",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-095] Migrate the site to Next.js with static export",
+    "body": "The planned stack is Next.js. Port the static site to Next.js with static export, keeping design, URLs and performance.\n\n**Acceptance criteria**\n- Static export deploys with the existing wrangler config\n- Visual parity at 390px and 1440px in both themes\n- Lighthouse performance 95+\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-095-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-096] Authentication shell with Supabase",
+    "body": "Add sign-in with magic links and a minimal signed-in shell that later tools plug into, with role claims for employee, manager and HR.\n\n**Acceptance criteria**\n- Auth works locally against `supabase start`\n- Role claims read from the database, not the client\n- Signed-out demo remains fully usable\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-096-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-097] Visual regression snapshots",
+    "body": "Add a Playwright script that screenshots key sections in both themes at 390px and 1440px and diffs against baselines.\n\n**Acceptance criteria**\n- `npm run snapshots` creates and compares images\n- Configurable threshold, diff images saved\n- Docs explain updating baselines\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-097-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-098] Internationalisation and right-to-left support",
+    "body": "HR tools are used worldwide. Move strings into locale files, add one more language and verify the layout in right-to-left mode.\n\n**Acceptance criteria**\n- All visible strings in `site/public/i18n/en.json`\n- One additional complete locale\n- RTL layout checked with screenshots\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** web\n\nComment on this issue to claim it, then branch as `feat/hr-098-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "web"
+    ]
+  },
+  {
+    "title": "[HR-099] Task recommender for new contributors",
+    "body": "Ask three questions (skills, time, interests) and rank open tasks from `tasks.json` with a transparent scoring function.\n\n**Acceptance criteria**\n- Explains why each task was recommended\n- Runs client-side\n- Unit tests with fixture tasks\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-099-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  },
+  {
+    "title": "[HR-100] Semantic search over the task board",
+    "body": "Add optional semantic search using precomputed task embeddings shipped as a static file, with keyword fallback.\n\n**Acceptance criteria**\n- Build script writes `task-vectors.json`\n- Keyword fallback when vectors are missing\n- Results in under 100 ms on a mid-range phone\n\n---\n**Area:** Platform, data & site · **Level:** advanced · **Track:** ai\n\nComment on this issue to claim it, then branch as `feat/hr-100-short-name`. Mark the task done in `tasks.json` in the same PR.",
+    "labels": [
+      "difficulty:hard",
+      "help wanted",
+      "ai"
+    ]
+  }
+]
