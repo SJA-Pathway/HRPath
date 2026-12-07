@@ -1,0 +1,21 @@
+{
+  "name": "hrpath",
+  "version": "0.1.0",
+  "private": true,
+  "description": "People-ops tooling: onboarding checklists, team directory, 30-60-90 plans and intern mentor matching.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./onboarding": "./src/onboarding.js",
+    "./directory": "./src/directory.js",
+    "./plan": "./src/plan.js",
+    "./mentors": "./src/mentors.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "issues": "node scripts/issues.mjs",
+    "verify": "node --test test/*.test.js && node scripts/issues.mjs --check",
+    "site": "cd site && npm run dev"
+  },
+  "engines": { "node": ">=20" }
+}
